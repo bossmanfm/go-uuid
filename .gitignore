@@ -1,0 +1,4 @@
+go-uuid
+*.exe
+*.log
+.DS_Store
